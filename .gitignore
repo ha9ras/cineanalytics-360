@@ -1,0 +1,26 @@
+# Downloaded datasets and generated Spark outputs
+/data/imdb/*.tsv.gz
+/data/movielens/
+/data/bronze/
+/data/silver/
+/data/gold/
+
+# Generated Parquet files (keep prebuilt recommender catalog)
+*.parquet
+!/models/recommender/catalog.parquet
+
+# Python & local app artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.streamlit/secrets.toml
+
+# OS, editor & document exports
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.pdf
+*.docx
