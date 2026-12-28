@@ -10,6 +10,28 @@ A Big Data movie and TV analytics platform powered by an **Apache Spark (PySpark
 
 ---
 
+## Dashboard & Benchmark Previews
+
+### Interactive AI Movie Recommender (Tab 5)
+![CineAnalytics 360 AI Movie Recommender](docs-assets/dashboard-ai-recommender.png)
+
+### Model Benchmarks & Catalog Analytics
+| Held-Out Test Benchmarks (`4,500` Unseen Users) | Recommender Catalog Distribution (`16,034` Movies) |
+| :---: | :---: |
+| ![Recommender Benchmarks](docs-assets/recommender-benchmarks.png) | ![Catalog Analytics](docs-assets/catalog-analytics.png) |
+
+---
+
+## Demo Walkthrough
+
+1. **Data Preparation:** Inspect the staged PySpark IMDb filtering funnel and TV episode-to-series aggregation counts.
+2. **Movie Overview:** Filter movies by release year and primary genre to explore trends, ratings, and vote distributions.
+3. **TV Series:** Compare series-level ratings, episode counts, and runtimes aggregated to one row per show.
+4. **Feature Relationships:** Explore missing-value audits, numeric summaries, runtime extremes, and the interactive Spearman correlation heatmap.
+5. **AI Movie Recommender:** Pick 10 favorite movies (or click a preset taste profile such as *Sci-Fi Mind-Benders*) and click **Get AI Recommendations** to receive ranked matches with **AI Like Probability**, **Taste Match**, and **"Because You Liked"** explanations.
+
+---
+
 ## Key Features
 
 ### 1. PySpark Medallion Data Pipeline (`pipeline/`, `src/`)
